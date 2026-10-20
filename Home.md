@@ -1,11 +1,1 @@
-As part of the embedded security course, we had to complete a black box attack on an Arduino Uno. The starting point of the projet is given by our teacher is this [project](https://github.com/parastuffs/Embedded-Security/wiki). There we can find the firmware we will put on the Arduino Uno and 
-
-
-
-```mermaid
-graph TD
-   A[Physical attack] --> B[]
-   B[] --> C[]
-   C[] --> D[]
-
-```
+<img width="791" height="603" alt="Capture d’écran 2026-10-07 101110" src="https://github.com/user-attachments/assets/e260f05a-67ff-417e-bb42-8d623e62e615" />
